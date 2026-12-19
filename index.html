@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Bharat MSME Financial Early-Warning Grid</title>
+    <meta
+      name="description"
+      content="Static browser-only prototype for analysing MSME receivables, payables, cash flow, early warnings, and What-If scenarios."
+    />
+    <meta property="og:title" content="Bharat MSME Financial Early-Warning Grid" />
+    <meta
+      property="og:description"
+      content="Static browser-only prototype for analysing MSME receivables, payables, cash flow, early warnings, and What-If scenarios."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- Only allowed external script: SheetJS (xlsx) for client-side Excel parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+  </head>
+  <body>
+    <button
+      id="hb"
+      type="button"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      onclick="toggleMobileNav()"
+    >
+      &#9776;
+    </button>
+    <div id="nav-backdrop" onclick="closeMobileNav()"></div>
+    <div id="app"></div>
+    <div id="mod" role="dialog" aria-modal="true" onclick="if (event.target === this) closeModal()">
+      <div id="mb"></div>
+    </div>
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Plain modular JavaScript (load order: helpers -> audit -> data -> analytics -> report -> auth) -->
+    <script src="./js/app.js" defer></script>
+    <script src="./js/audit.js" defer></script>
+    <script src="./js/data.js" defer></script>
+    <script src="./js/analytics.js" defer></script>
+    <script src="./js/report.js" defer></script>
+    <script src="./js/auth.js" defer></script>
+  </body>
+</html>

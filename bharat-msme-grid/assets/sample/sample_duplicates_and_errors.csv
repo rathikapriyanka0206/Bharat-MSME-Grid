@@ -1,0 +1,9 @@
+Invoice_ID,Client Name,Invoice Date,Due Date,Invoice Amount,Paid Date,Type,Status,Description
+DUP-101,Demo Buyer One,01/09/2026,01/10/2026,50000,,invoice,unpaid,Synthetic repeat test order
+DUP-102,Demo Buyer One,01/09/2026,01/10/2026,50000,,invoice,unpaid,Synthetic repeat test order
+ERR-103,,05/09/2026,05/10/2026,40000,,invoice,unpaid,Missing customer row
+ERR-104,Demo Buyer Two,10/09/2026,10/10/2026,0,,invoice,unpaid,Zero amount row
+ERR-105,Demo Buyer Three,12/09/2026,12/10/2026,-25000,,invoice,unpaid,Negative amount row
+ERR-106,Demo Buyer Four,not-a-date,not-a-date,75000,,invoice,unpaid,Invalid text date row
+OK-107,Demo Buyer Five,15/10/2026,15/11/2026,88000,20/11/2026,invoice,paid,Valid Indian DD/MM/YYYY date row
+OK-108,Demo Buyer Six,22/10/2026,21/11/2026,112000,,invoice,overdue,Valid unpaid overdue row

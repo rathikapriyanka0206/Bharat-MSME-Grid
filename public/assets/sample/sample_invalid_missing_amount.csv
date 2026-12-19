@@ -1,0 +1,4 @@
+Invoice_ID,Client Name,Due Date,Status,Description
+BAD-01,Demo Buyer Alpha,2026-10-15,unpaid,Missing amount column test row 1
+BAD-02,Demo Buyer Beta,2026-10-20,overdue,Missing amount column test row 2
+BAD-03,Demo Buyer Gamma,2026-11-05,paid,Missing amount column test row 3

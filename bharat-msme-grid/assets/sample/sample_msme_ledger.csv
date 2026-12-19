@@ -1,0 +1,13 @@
+Invoice_ID,Client Name,Supplier,Invoice Date,Due Date,Invoice Amount,Paid Date,Type,Status,Description,Branch_Code
+SYN-1001,Demo Textiles A,,2026-08-05,2026-09-04,145000,2026-09-10,invoice,paid,Synthetic yarn batch A,BLR-01
+SYN-1002,Demo Motors B,,2026-08-12,2026-09-11,220000,,invoice,overdue,Synthetic steel frames,PNQ-02
+SYN-1003,Demo Foods C,,2026-09-01,2026-10-01,98000,2026-10-05,invoice,paid,Synthetic packaging supply,MAA-01
+SYN-1004,Demo Hardware D,,2026-09-18,2026-10-18,175000,,invoice,overdue,Synthetic industrial fittings,DEL-03
+SYN-1005,Demo Textiles A,,2026-10-02,2026-11-01,132000,,invoice,unpaid,Synthetic yarn batch B,BLR-01
+SYN-1006,Demo Packaging E,,2026-10-15,2026-11-14,89000,,invoice,unpaid,Synthetic cartons order,HYD-01
+SYN-1007,Demo Motors B,,2026-11-01,2026-12-01,260000,,invoice,overdue,Synthetic axle assembly,PNQ-02
+SYN-1008,Demo Retail F,,2026-11-20,2026-12-20,114000,,invoice,pending,Synthetic seasonal stock,BOM-01
+SYN-2001,,Demo Raw Supplier 1,2026-09-05,2026-10-05,120000,2026-10-03,supplier,paid,Synthetic raw material bill,BLR-01
+SYN-2002,,Demo Raw Supplier 2,2026-10-10,2026-11-09,165000,,supplier,unpaid,Synthetic polymer supply,PNQ-02
+SYN-3001,Demo Operations,,2026-10-01,2026-10-25,85000,2026-10-24,expense,paid,Synthetic warehouse rent,BLR-01
+SYN-3002,Demo Operations,,2026-11-01,2026-11-25,92000,,expense,unpaid,Synthetic utility & payroll,BLR-01

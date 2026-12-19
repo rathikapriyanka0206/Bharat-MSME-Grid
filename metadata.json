@@ -1,0 +1,6 @@
+{
+  "name": "Bharat MSME Financial Early-Warning Grid",
+  "description": "Static browser-only prototype for analysing MSME receivables, payables, cash flow, early warnings, and What-If scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
